@@ -1,0 +1,1 @@
+This is your current working directory. AKA the folder you are in.

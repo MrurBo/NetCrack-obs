@@ -1,0 +1,1 @@
+You are loaded into the [[Terminal]]. The current server you are one is [[Home]]. You can run commands in your terminal. To get started, run the [[ls]] command. You will see all the files in the [[cwd]]. By default, your [[cwd]] is at `/home/user/`. To change your [[cwd]], use the [[cd]] command.
